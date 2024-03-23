@@ -44,6 +44,8 @@ Java, Go and C# will be used in the backend, and web components in the frontend.
 
 As expected it will produce docker images which will be deployed to Kubernetes clusters. Observability as usual.
 
+[Mateu](https://github.com/miguelperezcolom/mateu ) will be used for building the UIs.
+
 ## Conclusion
 
 This project is about dumping all the business and tech knowledge I have accumulated during so many years to an open source project, so it can be useful for any one. Also for developing some ideas I was not able to implement in previous projects.
