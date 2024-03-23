@@ -2,11 +2,48 @@ Mateu travel is an open source project which aims to, at some point, cover the w
 
 ## Background
 
-I have built several booking engines and information systems for travel agencies during my career. 
+I have built several booking engines and information systems for travel agencies during my career. Even though I think I have had the chance to help building great things I think I can still bring it one step further. Also I'd like to bring in new tech stacks and architectural approaches.
 
 ## Scope
 
+I plan to cover the whole operation of any travel agency (retailer and DMC) from product load to the B2C website, including financials, ...
+
+That means, in terms of features:
+
+- product load
+- purchases
+- service management
+- booking management
+- ingestion of bookings
+- high performance booking api 
+- b2b and b2c websites (including CMS functionalities)
+- invoicing
+- payments
+- user management, ...
+
+And, in terms of product:
+
+- hotel
+- transfer
+- car rental
+- flights
+- excursions
+- tickets
+- circuits
+- packages
+
+Also, extension points for adding integrations with third parties, workflow engines, ... so you can easily extend the system by adding custom adapters. A real open system.
+
 ## Tech
+
+It will be a real polyglot, distributed, scalable and top performant system. DDD will be used.
+
+Java, Go and C# will be used in the backend, and web components in the frontend.
+
+As expected it will produce docker images which will be deployed to Kubernetes clusters.
 
 ## Conclusion
 
+This project is about dumping all the business and tech knowledge I have accumulated during so many years to an open source project, so it can be useful for any one. Also for developing some ideas I was not able to implement in previous projects.
+
+Kind of taking the chance to rewrite from scratch what I have built for so many years.
