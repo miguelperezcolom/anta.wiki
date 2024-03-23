@@ -44,6 +44,8 @@ Java, Go and C# will be used in the backend, and web components in the frontend.
 
 As expected it will produce docker images which will be deployed to Kubernetes clusters. Observability as usual.
 
+ATDD as a rule during development, CI/CD, static code analysis, e2e tests with playwright, ... the whole stuff you expect in a top enterprise grade project.
+
 [Mateu](https://github.com/miguelperezcolom/mateu ) will be used for building the UIs.
 
 ## Conclusion
