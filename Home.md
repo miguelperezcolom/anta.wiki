@@ -46,4 +46,4 @@ As expected it will produce docker images which will be deployed to Kubernetes c
 
 This project is about dumping all the business and tech knowledge I have accumulated during so many years to an open source project, so it can be useful for any one. Also for developing some ideas I was not able to implement in previous projects.
 
-Kind of taking the chance to rewrite from scratch what I have built for so many years.
+Kind of taking the chance to rewrite from scratch what I have built for so many years, with the perspective of time and knowing what worked and what not.
