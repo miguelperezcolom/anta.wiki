@@ -34,13 +34,15 @@ And, in terms of product:
 
 Also, extension points for adding integrations with third parties, workflow engines, ... so you can easily extend the system by adding custom adapters. A real open system.
 
+A SaaS platform should be built at some point.
+
 ## Tech
 
 It will be a real polyglot, distributed, scalable and top performant system where DDD will extensively be used.
 
 Java, Go and C# will be used in the backend, and web components in the frontend. A BPMN engine will be a central component for defining dynamic flows and AI/ML will be used as an option where it makes sense (e.g. for planning transfers, dynamically calculating the best markup according to occupation and sales, ...).
 
-As expected it will produce docker images which will be deployed to Kubernetes clusters.
+As expected it will produce docker images which will be deployed to Kubernetes clusters. Observability as usual.
 
 ## Conclusion
 
