@@ -46,6 +46,8 @@ As expected it will produce docker images which will be deployed to Kubernetes c
 
 ATDD as a rule during development, CI/CD, static code analysis, e2e tests with playwright, ... the whole stuff you expect in a top enterprise grade project.
 
+I will take the chance for playing with some ideas: generate code for price calculation, prices in terms of business rules, ...
+
 [Mateu](https://github.com/miguelperezcolom/mateu ) will be used for building the UIs.
 
 ## Conclusion
