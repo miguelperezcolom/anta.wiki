@@ -6,7 +6,7 @@ I have built several booking engines and information systems for travel agencies
 
 ## Scope
 
-I plan to cover the whole operation of any travel agency (retailer and DMC) from product load to the B2C website, including financials, ...
+I plan to cover the whole operation of any travel agency (retailer, wholesaler and DMC) from product load to the B2C website, including financials, ...
 
 That means, in terms of features:
 
