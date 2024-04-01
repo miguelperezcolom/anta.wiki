@@ -34,7 +34,7 @@ And, in terms of product:
 - packages
 - generic services
 
-Also, extension points for adding integrations with third parties, workflow engines, ... so you can easily extend the system by adding custom adapters. A real open system.
+Also, extension points for adding integrations with third parties, workflow engines, ... so you can easily extend the system by adding custom adapters, webhooks, .... A real open system.
 
 A SaaS platform should be built at some point.
 
