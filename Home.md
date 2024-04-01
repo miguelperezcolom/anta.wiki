@@ -19,7 +19,8 @@ That means, in terms of features:
 - b2b and b2c websites (including CMS functionalities)
 - invoicing
 - payments
-- user management, ...
+- user management
+- ...
 
 And, in terms of product:
 
@@ -31,6 +32,7 @@ And, in terms of product:
 - tickets
 - circuits
 - packages
+- generic services
 
 Also, extension points for adding integrations with third parties, workflow engines, ... so you can easily extend the system by adding custom adapters. A real open system.
 
