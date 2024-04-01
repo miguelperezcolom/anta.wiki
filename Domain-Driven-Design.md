@@ -23,7 +23,7 @@ With such complexity level I'd say that we will indeed have a hierarchy of domai
 - operations (purchase)
 - financial (invoicing, payments)
 - management (reports, markups, ...)
-- websites
+- marketing / websites
 - information technology (IT)
 
 and, on top of all that, we will even have an additional domain regarding the Saas platform management and another one regarding the federation of companies.
