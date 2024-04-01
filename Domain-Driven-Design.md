@@ -14,7 +14,7 @@ We have several axis which drive our system:
 - products
 - travel agency type
 
-So, the same functionality (contracts, integrations, bookings, services, ...) is repeated for many products (hotel, transfer, activities, flight, ...). There exist also some areas (mainly supporting subdomains) which are not product dependant: invoicing, payments, user management, content management system (CMS), ...
+So, the same functionality (contracts, integrations, bookings, services, ...) is repeated for many products (hotel, transfer, activities, flight, ...). There exist also some areas (mainly supporting domains/subdomains) which are not product dependant: invoicing, payments, user management, content management system (CMS), ...
 
 With such complexity level I'd say that we will indeed have a hierarchy of domains and subdomains, the main ones being defined by the usual departments inside a travel agency. E.g.:
 
