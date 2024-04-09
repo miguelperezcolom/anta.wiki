@@ -4,7 +4,7 @@ As always we want to develop our system in an iterative and incremental way, try
 
 So, the main approach is to provide a comprehensive system for the most basic service and, from that point, progressively make the system grow. The epics could be something like this:
 
-- save a booking for a free text service and send it to the customer
+- create a booking for a free text service and send it to the customer
 - send that service to the provider
 - create an invoice for that booking
 - receive an invoice for that service
