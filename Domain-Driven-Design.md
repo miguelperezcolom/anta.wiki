@@ -8,7 +8,7 @@ Our problem space is the whole information system for a travel agency. Please no
 
 ## The domains and subdomains
 
-We have several axis which drive our system:
+With such a huge problem we need to break it down to more manageable pieces and, as said, we will follow DDD for that. We indeed have several axis which drive our system:
 
 - features
 - products
