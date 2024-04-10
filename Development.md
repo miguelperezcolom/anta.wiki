@@ -1,0 +1,1 @@
+Here I will include tech specs and any other document related to development.
