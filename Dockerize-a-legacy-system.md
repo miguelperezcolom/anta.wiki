@@ -4,7 +4,7 @@ Our starting point is a legacy system for a travel agency, deployed in an old li
 
 The whole company operation depends on that legacy system and, even though we have a backup of all the files that we think are significant, we have no warranty that we are able to survive a server loss. At best we will need several days/weeks to recover it so the company can simply not continue.
 
-Also, as the server is very old and has never been updated since installed it's causing problems when we want to add new services. Also an update is needed for security patches and fixes.
+Also, as the server is very old and has never been updated since installed it's causing problems when we want to add new services. Also an update is needed for applying security patches and fixes.
 
 Along this document we will see how we avoid that extremely dangerous situation by dockerizing it, deploying it to a kubernetes cluster and creating the documentation for replaying the process.
 
