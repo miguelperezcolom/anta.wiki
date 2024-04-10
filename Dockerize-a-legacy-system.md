@@ -10,7 +10,11 @@ Along this document we will see how we avoid that extremely dangerous situation 
 
 ## Analysis
 
-This is the C4 level 1 diagram:
+Now we will analyze the problem.
+
+### The legacy system
+
+This is the C4 level 1 diagram of the legacy system:
 
 ![C4 level 1 diagram](img/mateu-travel-c4-level1.drawio.svg)
 
