@@ -2,6 +2,7 @@
 - [Product](Product)
 - [Development](Development)
   - [Roadmap](Roadmap)
+  - [Blog](Blog)
 - [Tech](Tech)
   - [DDD](Domain-Driven-Design)
   - [Arch](Architecture)
