@@ -32,7 +32,7 @@ These are the different components we need to containerize:
 
 - the database (postgresql 9.5)
 - the smtp server (postfix)
-- the servlet container (jetty 9)
+- the app servlet container (jetty 9)
 - the L2 cache synchronization message broadcater (another jetty 9 servlet container)
 - the statistics collector (another jetty 9 servlet container)
 - an adapter for hotelbeds (another jetty 9 servlet container)
