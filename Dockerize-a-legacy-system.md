@@ -40,6 +40,8 @@ These are the different components we need to containerize:
 - an nginx
 - mateu travel (a spring boot application running on java 21)
 
+Many of those components rely on configuration files. Also there are some additional files (e.g. ssl certificates) which we need to have in mind.
+
 ## Design
 
 We will create an image for every component which will contain the required configuration files, and the kubernetes configuration files for deploying them all in any cluster.
