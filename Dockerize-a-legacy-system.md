@@ -61,16 +61,29 @@ These are the different contents that we want to put inside each image:
   - broadcaster app war
   - configuration files
 - statistics collector (from a java 8 image)
+- TBC
 
 These are the mappings that will happen when deploying them:
 
-
-
+TBD
 
 ## Implementation
 
+We will at first create a kubernetes cluster in Hetzner cloud and add nodes as needed for deploying the different containers. We will follow this sequence:
+
+- database
+- postfix
+- broadcaster
+- nginx
+- app
+- ...
+
 ## Testing
 
+We will test this manually.
+
 ## Conclusion
+
+TBD
 
 ## References
