@@ -78,6 +78,10 @@ We will at first create a kubernetes cluster in Hetzner cloud and add nodes as n
 - app
 - ...
 
+Useful links:
+
+- https://github.com/io-sgr/docker-java-oracle
+
 ## Testing
 
 We will test this manually. I will involve the legacy system users in that by providing a public url.
