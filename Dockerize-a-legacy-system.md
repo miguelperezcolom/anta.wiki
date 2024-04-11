@@ -18,6 +18,29 @@ This is the C4 level 1 diagram of the legacy system:
 
 ![C4 level 1 diagram](img/mateu-travel-c4-level1.drawio.svg)
 
+Please notice that it is, indeed, the same diagram as per the system we want to develop (Mateu Travel).
+
+This legacy system is built with java, being the user interface a web one built using GWT. OOP has been used along the system, being the objects persisted to a relational database (postgresql) using an ORM (Kodo/OpenJPA). That ORM uses a L2 cache which helps performance.
+
+The application is deployed as a jse web application to a jetty servlet container running on java 8.
+
+The source code is not owned by the company, so we can not easily introduce new features nor change existing ones.
+
+#### The components
+
+These are the different components we need to containerize:
+
+- the database (postgresql 9.5)
+- the smtp server (postfix)
+- the servlet container (jetty 9)
+- the L2 cache synchronization message broadcater (another jetty 9 servlet container)
+- the statistics collector (another jetty 9 servlet container)
+- an adapter for hotelbeds (another jetty 9 servlet container)
+- a monitor app (a simple java process)
+- an nginx
+- mateu travel (a spring boot application running on java 21)
+
+We will create an image for every component which will contain the required configuration files, and the kubernetes configuration files for deploying them all in any cluster.
 
 ## Design
 
