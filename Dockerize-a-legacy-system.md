@@ -46,6 +46,27 @@ Many of those components rely on configuration files. Also there are some additi
 
 We will create an image for every component which will contain the required configuration files, and the kubernetes configuration files for deploying them all in any cluster.
 
+These are the different contents that we want to put inside each image:
+
+- database (from a postgres 9.5 image)
+  - nothing added
+- smt server (from a postfix image)
+  - dkim key and configuration
+- app web server (from a java 8 image)
+  - jetty9
+  - legacy app war
+  - configuration files
+- L2 cache synchronization message broadcater (from a java 8 image)
+  - jetty9
+  - broadcaster app war
+  - configuration files
+- statistics collector (from a java 8 image)
+
+These are the mappings that will happen when deploying them:
+
+
+
+
 ## Implementation
 
 ## Testing
