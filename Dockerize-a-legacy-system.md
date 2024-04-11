@@ -81,6 +81,8 @@ We will at first create a kubernetes cluster in Hetzner cloud and add nodes as n
 Useful links:
 
 - https://github.com/io-sgr/docker-java-oracle
+- https://github.com/oracle/docker-images/blob/main/OracleJava/8/jdk/Dockerfile
+
 
 ## Testing
 
