@@ -1,4 +1,4 @@
-Mateu travel is an open source project which aims to, at some point, cover the whole operation of any travel agency.
+Antonia is an open source project which aims to, at some point, provide an sopen source Saas platform which covers the whole operation of any travel agency.
 
 ## Background
 
