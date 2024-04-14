@@ -1,6 +1,6 @@
 We will follow domain driven design (DDD) guidelines for developing our system. That will help us to model our business using the same language used by our users (less friction) and divide our complex problem in smaller ones that should be easier to manage. We would have done it anyway, but by following DDD guidelines we will be doing it in a recognizable way. 
 
-The tactical side of DDD will also help us to design each of the different components of our model from a technologically agnostic point of view. We will be using aggregates, entities, value objects, domain services, repositories, factories and domain events and we will try to avoid them being contaminated by the technical details. I'm very keen on introducing functional programming in our domain and push to the outside layers the side effects (UI and store related stuff).
+The tactical side of DDD will also help us to design each of the different components of our model from a technologically agnostic point of view. We will be using aggregates, entities, value objects, domain services, repositories, factories and domain events in our domain layer and we will try to avoid them being contaminated by the technical details. I'm very keen on introducing functional programming in our domain layer and push to the outside layers the side effects (UI and store related stuff).
 
 ## Our problem space
 
