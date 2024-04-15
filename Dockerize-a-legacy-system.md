@@ -47,6 +47,8 @@ Many of those components rely on configuration files. Also there are some additi
 
 We will create an image for every component which will contain the required configuration files, and the kubernetes configuration files for deploying them all in any cluster.
 
+A prior database clean up is advisable.
+
 These are the different contents that we want to put inside each image:
 
 - database (from a postgres 9.5 image)
