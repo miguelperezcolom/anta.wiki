@@ -31,6 +31,7 @@ The source code is not owned by the company, so we can not easily introduce new 
 These are the different components we need to containerize:
 
 - the database (postgresql 9.5)
+- the dkim server
 - the smtp server (postfix)
 - the app servlet container (jetty 9)
 - the L2 cache synchronization message broadcater (another jetty 9 servlet container)
@@ -50,8 +51,8 @@ These are the different contents that we want to put inside each image:
 
 - database (from a postgres 9.5 image)
   - nothing added
-- smt server (from a postfix image)
-  - dkim key and configuration
+- smtp server (from a postfix image)
+  - dkim server with key and configuration
 - app web server (from a java 8 image)
   - jetty9
   - legacy app war
