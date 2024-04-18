@@ -96,3 +96,5 @@ We will test this manually. I will involve the legacy system users in that by pr
 TBD
 
 ## References
+
+- https://community.hetzner.com/tutorials/setup-your-own-scalable-kubernetes-cluster
