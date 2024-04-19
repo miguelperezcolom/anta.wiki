@@ -46,7 +46,14 @@ Next we want to install sendmail and test our installation:
 ```sh
 
 dnf install -y sendmail
-vi mensaje.txt
+echo "To: miguelperezcolom@gmail.com
+From: miguel@mateu.io
+Subject: saludo
+
+Hola!!!
+Un saludo,
+
+Miguel" > mensaje.txt
 sendmail miguelperezcolom@gmail.com < mensaje.txt 
 dnf install -y telnet
 telnet gmail-smtp-in.l.google.com 25
