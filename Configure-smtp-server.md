@@ -48,14 +48,14 @@ Next we want to install sendmail and test our installation:
 dnf install -y sendmail
 vi mensaje.txt
 sendmail miguelperezcolom@gmail.com < mensaje.txt 
-  343  dnf install -y telnet
-  344  telnet gmail-smtp-in.l.google.com 25
-  345  ping gmail-smtp-in.l.google.com
-  346  telnet gmail-smtp-in.l.google.com 25
-  350  cat /var/log/maillog 
-  352  dnf install -y netstat
-  353  dnf install -y net-tools
-  362  netstat -na | grep 8891
+dnf install -y telnet
+telnet gmail-smtp-in.l.google.com 25
+ping gmail-smtp-in.l.google.com
+telnet gmail-smtp-in.l.google.com 25
+cat /var/log/maillog 
+dnf install -y netstat
+dnf install -y net-tools
+netstat -na | grep 8891
 
 ```
 
