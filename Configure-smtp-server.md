@@ -29,17 +29,31 @@ dnf install -y opendkim opendkim-tools
 systemctl enable opendkim
 systemctl start opendkim
 vi /etc/opendkim.conf
+> Mode    sv
+> Socket  inet:8891@localhost
+< #Socket local:/run/opendkim/opendkim.sock
+> Domain  mateu.io
+
 dnf install -y opendkim-genkey
 vi /etc/hostname 
-hostname
+> clone1.mateu.io    ### needs to contain the domain name
 hostnamectl
+hostname
 opendkim-default-keygen
 systemctl restart opendkim
-cat /etc/opendkim/keys/default.txt
-vi /etc/postfix/main.cf
+cat /etc/opendkim/keys/default.txt ## to be added to DNS TXT record
+echo "
+# Milter configuration
+milter_default_action = accept
+milter_protocol = 6
+smtpd_milters = inet:127.0.0.1:8891
+non_smtpd_milters = $smtpd_milters
+" >> /etc/postfix/main.cf
 systemctl restart postfix
 
 ```
+
+
 
 Next we want to install sendmail and test our installation:
 
