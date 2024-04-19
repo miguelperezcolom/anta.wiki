@@ -54,7 +54,7 @@ Hola!!!
 Un saludo,
 
 Miguel" > mensaje.txt
-sendmail miguelperezcolom@gmail.com < mensaje.txt 
+sendmail -vt < mensaje.txt
 dnf install -y telnet
 telnet gmail-smtp-in.l.google.com 25
 ping gmail-smtp-in.l.google.com
