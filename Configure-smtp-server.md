@@ -72,3 +72,13 @@ In the end we will test the email by using . We simply need to go to the webpage
 ## Conclusion
 
 
+## References
+
+- https://tecadmin.net/setup-domainkeys-dkim-on-postfix-centos-rhel/
+- https://www.linuxbabe.com/redhat/set-up-opendkim-centos-8-rhel-8
+- https://www.linuxbabe.com/redhat/set-up-spf-dkim-postfix-centos
+- https://webhostinggeeks.com/howto/disable-ipv6-on-redhat-centos-6-centos-7/
+- https://www.dnsbl.info/dnsbl-database-check.php
+- https://docs.hetzner.com/cloud/servers/faq/#why-can-i-not-send-any-mails-from-my-server
+- https://www.mail-tester.com/
+
