@@ -8,6 +8,8 @@ This article is about configuring that smtp server to be used from Antonia.
 
 We simply need to install a dedicated Postfix which will be listening on port 25 on our server. So Antonia only needs to deal with a standard smtp server and that, indeed, makes our code simpler.
 
+![Email sending components](img/estec-smtp.drawio.svg)
+
 For installing Postfix in our server we need to issue the following commands:
 
 ```sh
